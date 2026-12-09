@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Tanya Sharma! 👋</h1>
+<h1 align="center">Hi, I'm Tanya Sharma!🤗 **</h1>
 
 <h3 align="center">Business Analyst | Data Analyst | Business Intelligence | AI Agents & Automation</h3>
 
